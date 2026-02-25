@@ -40,7 +40,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=haniehvzr&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak-stats?user=haniehvzr&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haniehvzr&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
 </div>
 
 <div align="center">
